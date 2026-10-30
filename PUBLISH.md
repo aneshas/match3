@@ -29,7 +29,7 @@ The app is called **Gummy Joy** (chosen 25 October 2026: "Jelly Joy", "Jelly Cru
   - Candy icons: Robert Brooks "Match three candy" pack, commercial use allowed, no attribution needed, no redistribution. Fine inside the app; keep the repo private.
   - Hand cursor and the original effect sounds: Kenney, CC0.
   - **Music loops (17 tracks)**: "Cozy Tunes" by Pizza Doggy on itch.io (<https://pizzadoggy.itch.io/cozy-tunes>), free with an optional donation, tagged royalty free, no attribution required on the page (the author welcomes a credit). The binding terms are the "License Agreement.pdf" inside the download: **drop that PDF into `Match3/Resources/Music/` as `LICENSE-cozy-tunes.pdf`** so the repo carries it, and consider the donation since the app is paid. The preview video uses one loop too.
-  - **The two newer effect sounds** (`striped.caf`, `wrapped.caf`, sources `sounds/*.ogg`): source still unknown to the repo. If they are Pizza Doggy's "Cozy FX" pack, say so and the same note covers them.
+  - **The two newer effect sounds** (`striped.caf`, `wrapped.caf`, sources `sounds/*.ogg`): from OpenGameArt.org. Still needed: the page URL of each, its license (CC0 needs nothing; CC-BY needs the author named on the support page and in the description), and the license text next to the `.caf` files.
   - Code-drawn art and app icon: yours.
 
 ## 3. Devices and testing before the store (you + Claude)
