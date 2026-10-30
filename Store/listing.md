@@ -37,6 +37,8 @@ First release.
 
 ## App Review notes
 
+The reply to the first review request (Guideline 2.1, six questions) is in `Store/review-reply.md`; its text also goes into the Notes field.
+
 This game is designed for players with intellectual disabilities, so it deliberately has no menus, no settings on screen and no text at all outside the caregiver panel: the Play button is an icon, and finishing a level shows a star and the next level's new candy bursting.
 
 - The caregiver panel opens by holding two fingers on the logo candy at the top of the Play screen for about three seconds.
