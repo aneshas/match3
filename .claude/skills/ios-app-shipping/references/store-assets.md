@@ -55,18 +55,30 @@ art around a centered logo and a phone capture, with nothing important near the 
 
 ## App preview video
 
+**Rejected once (Guideline 2.3.4): any framing around the capture.** A preview must be the
+app's screen filling the whole frame; the only additions Apple allows are narration and
+text or video overlays on top of it. A gradient background with a caption and the capture
+in a rounded frame, which looks like a screenshot, is "framing". Screenshots may be
+composed; previews may not.
+
 Optional, up to three per slot. Specs: 15 to 30 s, H.264 High profile 4.0 at 10 to 12
 Mbit/s, 30 fps max, stereo AAC 256 kbit/s at 44.1 or 48 kHz (a silent stereo track is
 acceptable, but a licensed loop is nicer), resolution by slot not by device: every current
 iPhone takes 886 x 1920, iPad 1200 x 1600. Poster frame defaults to 5 s; pick a better one
 in App Store Connect.
 
-`scripts/make-preview.sh` is the pipeline: record autoplay with `simctl recordVideo`,
-patch capture artifacts (`preview-clean.swift`), compose the background with the caption
-(`compose-screenshot`), mask the clip's corners (`preview-roundmask.swift`), then ffmpeg
-scales the clip onto the background, trims to the interesting window and adds the
-normalized, faded audio. Trim points come from probing frames (`px.swift`) for the moment
-the first screen appears and the celebration ends.
+The capture must have the slot's aspect ratio (iPhone 886 x 1920 is 0.46; the foldable
+simulator is 0.69, so it cannot be used). When no simulator of the right shape exists, the
+user records on the device (Control Center > Screen Recording, AirDrop the file) and
+`scripts/make-preview-from-recording.sh <recording> <out> <start> [duration]` trims it,
+scales and crops the aspect leftovers (never pads), re-encodes to spec, keeps or replaces
+the audio (`MUSIC=` a loop, normalized and faded) and can burn a caption over the first
+seconds (`CAPTION=`, rendered by `preview-caption.swift` because Homebrew ffmpeg has no
+`drawtext`). `SLOT=ipad` for 1200 x 1600. Trim points come from probing frames (`px.swift`)
+for the moment the first screen appears and the celebration ends.
+
+`scripts/make-preview.sh` is the headless version that was rejected; its recording and
+`preview-clean.swift` disc-patching steps are still the way to record a simulator.
 
 ## Hosting the required pages
 

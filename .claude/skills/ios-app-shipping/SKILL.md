@@ -86,7 +86,9 @@ would close the gap.
 6. **Assets** (`store-assets.md`): screenshots at the exact required sizes, PNG without an
    alpha channel (App Store Connect rejects transparency), composed on the app's own
    colors with a caption each; the 1024-square in-app purchase review image; text-free
-   header and search banners; a 15 to 30 second preview with a stereo audio track.
+   header and search banners; a 15 to 30 second preview with a stereo audio track that
+   shows the app full-frame (any framing or background around the capture is rejected;
+   record on a device when no simulator has the slot's shape).
 
 7. **Publish** (`publishing.md`): developer account, agreements, Small Business Program,
    the App Store Connect record, in-app purchase record, privacy "data not collected",

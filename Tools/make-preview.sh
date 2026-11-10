@@ -1,4 +1,8 @@
 #!/bin/sh
+# REJECTED BY APP REVIEW (Guideline 2.3.4, Nov 2026): a preview must be the app screen
+# full-frame; the gradient, caption and rounded frame this script composes count as
+# "framing". Kept for the recording and disc-patching steps only. Use
+# make-preview-from-recording.sh with a recording from a real device instead.
 # Builds the App Store app preview (iPhone, 886x1920, 28 s, music) from a headless
 # simulator recording. See PUBLISH.md step 4 and CLAUDE.md "Headless simulator verification".
 #
